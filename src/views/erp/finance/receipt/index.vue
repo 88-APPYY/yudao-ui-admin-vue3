@@ -146,6 +146,14 @@
           <Icon icon="ep:download" class="mr-5px" /> 导出
         </el-button>
         <el-button
+          type="primary"
+          plain
+          @click="handleImport"
+          v-hasPermi="['erp:finance:receipt:import']"
+        >
+          <Icon icon="ep:upload" class="mr-5px" /> 导入
+        </el-button>
+        <el-button
           type="danger"
           plain
           @click="handleDelete(selectionList.map((item) => item.id))"
